@@ -1,5 +1,7 @@
 # Deployment and Diagnostics Guide
-https://github.com/jamilahmed2/Deployment-guide/blob/main/Diagnostics.md
+- https://github.com/jamilahmed2/Deployment-guide/blob/main/Diagnostics.md
+- [Incus Container Setup Guide](./Incus-Setup-Guide.md) — Share a VPS with multiple users through isolated Linux containers, each with dedicated resource limits, SSH access, and sudo privileges.
+
 
 ## Table of Contents
 
